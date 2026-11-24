@@ -46,7 +46,7 @@ final class LocalizationsTests: XCTestCase {
     var keysSet = Set<Set<String>>()
     for stringsFile in getStringsFileList() {
       let path = (bundlePath as NSString).appendingPathComponent(stringsFile)
-      let data = try Data(contentsOf: URL(fileURLWithPath: path))
+      let data = try Data(contentsOf: URL(filePath: path))
 
       var format = PropertyListSerialization.PropertyListFormat.binary
       let stringDict = try PropertyListSerialization.propertyList(from: data, options: [], format: &format) as! [String: AnyObject]
