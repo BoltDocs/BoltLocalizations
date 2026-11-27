@@ -1531,6 +1531,23 @@
         }
       }
     },
+    "Library-ImportedFeeds-List-RemoveAlert-removeFeedWithInstalledDocsetsMessage" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do you really want to remove the feed? Any docsets installed from this feed will also be deleted."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "确认要删除订阅源吗？通过此订阅源安装的文档集也将一并删除。"
+          }
+        }
+      }
+    },
     "Library-ImportedFeeds-List-RemoveAlert-removeMessageFormat" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1544,6 +1561,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "确认要删除“%@”吗？"
+          }
+        }
+      }
+    },
+    "Library-ImportedFeeds-List-RemoveAlert-removeWithInstalledDocsetsMessageFormat" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Do you really want to remove feed “%@”? Any docsets installed from this feed will also be deleted."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "确认要删除“%@”吗？通过此订阅源安装的文档集也将一并删除。"
           }
         }
       }
