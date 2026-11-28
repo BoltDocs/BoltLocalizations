@@ -2041,6 +2041,23 @@
         }
       }
     },
+    "Lookup-BookmarkList-emptyTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Bookmarks"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无书签"
+          }
+        }
+      }
+    },
     "Lookup-SearchScope-Contents" : {
       "extractionState" : "manual",
       "localizations" : {
