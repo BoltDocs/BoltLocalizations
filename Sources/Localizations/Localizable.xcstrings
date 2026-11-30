@@ -2058,6 +2058,23 @@
         }
       }
     },
+    "Lookup-HistoryList-emptyTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No History"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无浏览记录"
+          }
+        }
+      }
+    },
     "Lookup-SearchScope-Contents" : {
       "extractionState" : "manual",
       "localizations" : {
