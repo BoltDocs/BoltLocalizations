@@ -2330,7 +2330,7 @@
         }
       }
     },
-    "Preferences-About-acknowledgementsTitle" : {
+    "Settings-About-acknowledgementsTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2347,7 +2347,7 @@
         }
       }
     },
-    "Preferences-About-Contribute-helpTranslateButtonTitle" : {
+    "Settings-About-Contribute-helpTranslateButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2364,7 +2364,7 @@
         }
       }
     },
-    "Preferences-About-Contribute-localizationTitle" : {
+    "Settings-About-Contribute-localizationTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2381,7 +2381,7 @@
         }
       }
     },
-    "Preferences-About-Contribute-openSourceFooter" : {
+    "Settings-About-Contribute-openSourceFooter" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2398,7 +2398,7 @@
         }
       }
     },
-    "Preferences-About-Contribute-openSourceLibrariesTitle" : {
+    "Settings-About-Contribute-openSourceLibrariesTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2415,7 +2415,7 @@
         }
       }
     },
-    "Preferences-About-Contribute-openSourceRepositoryTitle" : {
+    "Settings-About-Contribute-openSourceRepositoryTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2432,7 +2432,7 @@
         }
       }
     },
-    "Preferences-About-contributeTitle" : {
+    "Settings-About-contributeTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2449,7 +2449,7 @@
         }
       }
     },
-    "Preferences-About-privacyPolicyTitle" : {
+    "Settings-About-privacyPolicyTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2466,7 +2466,7 @@
         }
       }
     },
-    "Preferences-About-title" : {
+    "Settings-About-title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2483,7 +2483,7 @@
         }
       }
     },
-    "Preferences-About-websiteTitle" : {
+    "Settings-About-websiteTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2500,7 +2500,7 @@
         }
       }
     },
-    "Preferences-Home-Appearance-changeIconButtonTitle" : {
+    "Settings-Home-Appearance-changeIconButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2517,7 +2517,7 @@
         }
       }
     },
-    "Preferences-Home-Appearance-sectionTitle" : {
+    "Settings-Home-Appearance-sectionTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2534,7 +2534,7 @@
         }
       }
     },
-    "Preferences-Home-Appearance-tintColorButtonTitle" : {
+    "Settings-Home-Appearance-tintColorButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2551,7 +2551,7 @@
         }
       }
     },
-    "Preferences-Home-Appearance-toastToBeImplemented" : {
+    "Settings-Home-Appearance-toastToBeImplemented" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2568,7 +2568,7 @@
         }
       }
     },
-    "Preferences-Home-CacheClear-alertMessage" : {
+    "Settings-Home-CacheClear-alertMessage" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2585,7 +2585,7 @@
         }
       }
     },
-    "Preferences-Home-CacheClear-alertTitle" : {
+    "Settings-Home-CacheClear-alertTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2602,7 +2602,7 @@
         }
       }
     },
-    "Preferences-Home-DebugDiagnostics-sectionTitle" : {
+    "Settings-Home-DebugDiagnostics-sectionTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2619,7 +2619,7 @@
         }
       }
     },
-    "Preferences-Home-DebugDiagnostics-testCrashButtonTitle" : {
+    "Settings-Home-DebugDiagnostics-testCrashButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2636,7 +2636,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetsUpToDateAlert-message" : {
+    "Settings-Home-DocsetsUpToDateAlert-message" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2653,7 +2653,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetsUpToDateAlert-title" : {
+    "Settings-Home-DocsetsUpToDateAlert-title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2670,7 +2670,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetUpdates-checkForUpdatesButtonTitle" : {
+    "Settings-Home-DocsetUpdates-checkForUpdatesButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2687,7 +2687,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetUpdates-sectionTitle" : {
+    "Settings-Home-DocsetUpdates-sectionTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2704,7 +2704,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetUpdates-updateCheckingFrequencyDaily" : {
+    "Settings-Home-DocsetUpdates-updateCheckingFrequencyDaily" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2721,7 +2721,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetUpdates-updateCheckingFrequencyMonthly" : {
+    "Settings-Home-DocsetUpdates-updateCheckingFrequencyMonthly" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2738,7 +2738,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetUpdates-updateCheckingFrequencyNever" : {
+    "Settings-Home-DocsetUpdates-updateCheckingFrequencyNever" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2755,7 +2755,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetUpdates-updateCheckingFrequencyPickerTitle" : {
+    "Settings-Home-DocsetUpdates-updateCheckingFrequencyPickerTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2772,7 +2772,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetUpdates-updateCheckingFrequencyWeekly" : {
+    "Settings-Home-DocsetUpdates-updateCheckingFrequencyWeekly" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2789,7 +2789,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetUpdatesAvailableAlert-message" : {
+    "Settings-Home-DocsetUpdatesAvailableAlert-message" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2824,7 +2824,7 @@
         }
       }
     },
-    "Preferences-Home-DocsetUpdatesAvailableAlert-title" : {
+    "Settings-Home-DocsetUpdatesAvailableAlert-title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2841,7 +2841,7 @@
         }
       }
     },
-    "Preferences-Home-General-clearCacheButtonTitle" : {
+    "Settings-Home-General-clearCacheButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2858,7 +2858,7 @@
         }
       }
     },
-    "Preferences-Home-General-desktopModeToggleTitle" : {
+    "Settings-Home-General-desktopModeToggleTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2875,7 +2875,7 @@
         }
       }
     },
-    "Preferences-Home-General-privateBrowsingToggleTitle" : {
+    "Settings-Home-General-privateBrowsingToggleTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2892,7 +2892,7 @@
         }
       }
     },
-    "Preferences-Home-General-sectionTitle" : {
+    "Settings-Home-General-sectionTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2909,7 +2909,7 @@
         }
       }
     },
-    "Preferences-Home-Help-aboutButtonTitle" : {
+    "Settings-Home-Help-aboutButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2926,7 +2926,7 @@
         }
       }
     },
-    "Preferences-Home-Help-sectionTitle" : {
+    "Settings-Home-Help-sectionTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2943,7 +2943,7 @@
         }
       }
     },
-    "Preferences-Home-Help-SendFeedbackAlert-issueTrackerButtonTitle" : {
+    "Settings-Home-Help-SendFeedbackAlert-issueTrackerButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2960,7 +2960,7 @@
         }
       }
     },
-    "Preferences-Home-Help-SendFeedbackAlert-message" : {
+    "Settings-Home-Help-SendFeedbackAlert-message" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2977,7 +2977,7 @@
         }
       }
     },
-    "Preferences-Home-Help-SendFeedbackAlert-sendEmailButtonTitle" : {
+    "Settings-Home-Help-SendFeedbackAlert-sendEmailButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2994,7 +2994,7 @@
         }
       }
     },
-    "Preferences-Home-Help-SendFeedbackAlert-title" : {
+    "Settings-Home-Help-SendFeedbackAlert-title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3011,7 +3011,7 @@
         }
       }
     },
-    "Preferences-Home-Help-sendFeedbackButtonTitle" : {
+    "Settings-Home-Help-sendFeedbackButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3028,7 +3028,7 @@
         }
       }
     },
-    "Preferences-Home-InternalDiagnostics-checkUpdateButtonTitle" : {
+    "Settings-Home-InternalDiagnostics-checkUpdateButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3045,7 +3045,7 @@
         }
       }
     },
-    "Preferences-Home-InternalDiagnostics-resetData" : {
+    "Settings-Home-InternalDiagnostics-resetData" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3062,7 +3062,7 @@
         }
       }
     },
-    "Preferences-Home-InternalDiagnostics-sectionTitle" : {
+    "Settings-Home-InternalDiagnostics-sectionTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3079,7 +3079,7 @@
         }
       }
     },
-    "Preferences-Home-InternalDiagnostics-thirdPartyComponentVersionsTitle" : {
+    "Settings-Home-InternalDiagnostics-thirdPartyComponentVersionsTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3096,7 +3096,7 @@
         }
       }
     },
-    "Preferences-Home-InternalDiagnostics-typeBrowserButtonTitle" : {
+    "Settings-Home-InternalDiagnostics-typeBrowserButtonTitle" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3113,7 +3113,7 @@
         }
       }
     },
-    "Preferences-Home-InternalDiagnostics-webViewInspector" : {
+    "Settings-Home-InternalDiagnostics-webViewInspector" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3130,24 +3130,24 @@
         }
       }
     },
-    "Preferences-Home-title" : {
+    "Settings-Home-title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Preferences"
+            "value" : "Settings"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "偏好设置"
+            "value" : "设置"
           }
         }
       }
     },
-    "Preferences-ThirdPartyComponentVersions-Title" : {
+    "Settings-ThirdPartyComponentVersions-Title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3164,7 +3164,7 @@
         }
       }
     },
-    "Preferences-TintColor-title" : {
+    "Settings-TintColor-title" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
