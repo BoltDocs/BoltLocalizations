@@ -2466,6 +2466,23 @@
         }
       }
     },
+    "Settings-About-termsOfUse" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terms of Use"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用条款"
+          }
+        }
+      }
+    },
     "Settings-About-title" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2922,6 +2939,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "关于 Bolt"
+          }
+        }
+      }
+    },
+    "Settings-Home-Help-rateAndReview" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rate & Review"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "评价应用"
           }
         }
       }
