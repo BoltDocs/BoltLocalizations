@@ -2194,6 +2194,40 @@
         }
       }
     },
+    "MainFeed-unavailable_apple" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple API Reference docsets are not available for direct download. However, you can transfer and import them from your Mac."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple API Reference 文档集无法直接下载，但是你可以从 Mac 传输并导入相关文档集。"
+          }
+        }
+      }
+    },
+    "MainFeed-unavailable_apple-actionTitle" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Learn How to Import"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "了解如何导入"
+          }
+        }
+      }
+    },
     "MainFeed-unavailable_dom" : {
       "extractionState" : "manual",
       "localizations" : {
