@@ -64,6 +64,7 @@ let package = Package(
       path: "./Tests",
       swiftSettings: [
         .unsafeFlags(["-warn-soft-deprecated"]),
+        .enableUpcomingFeature("MemberImportVisibility"),
         .swiftLanguageMode(.v5),
       ]
     ),
